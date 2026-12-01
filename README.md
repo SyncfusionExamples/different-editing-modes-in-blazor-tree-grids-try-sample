@@ -40,12 +40,19 @@ This sample demonstrates editing functionality using the Syncfusion [Blazor Tree
 
 1. Open the repository folder in Visual Studio Code.
 2. Open the integrated terminal.
-3. Navigate to the project directory containing the solution.
-
-```bash
-dotnet restore
-dotnet run
-```
+3. Navigate to the directory containing `.csproj` file.
+4. Restore the NuGet packages by running the following command:
+   ```bash
+   dotnet restore
+   ```
+5. Build the application by running the following command:
+   ```bash
+   dotnet build
+   ```
+6. Run the application by executing the following command:
+   ```bash
+   dotnet run
+   ```
 
 ## Support and Feedback
 
